@@ -1,0 +1,8 @@
+{
+  "name": "Manim-Orchestra Control Plane",
+  "description": "A high-end dashboard for managing multi-channel video generation pipelines using Manim and Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
